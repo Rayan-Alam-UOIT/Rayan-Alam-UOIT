@@ -10,14 +10,14 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
 **Feel free to reach out or connect!**
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rayan-alam" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>
-  <a href="mailto:alamrayan103@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a>
-  <a href="https://rayanalam.dev" target="_blank"><img src="https://skillicons.dev/icons?i=htmx" width="40" height="40" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rayan-alam" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="mailto:alamrayan103@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" title="Gmail"/></a>
+  <a href="https://rayanalam.dev" target="_blank"><img src="https://skillicons.dev/icons?i=htmx" width="40" height="40" alt="Portfolio" title="Portfolio" /></a>
 </p>
 
 
+<br />
 
-## Tech Stack
 
 <p align="center">
   <img src="./stack-languages.svg" width="49%" alt="Languages: Python, TypeScript, JavaScript, C++, Java, Dart" />
@@ -26,13 +26,13 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
   <img src="./stack-data.svg" width="49%" alt="AI/ML & Databases: PyTorch, scikit-learn, MySQL, SQLite, pandas, NumPy" />
 </p>
 
-
-
+<br />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=180&section=footer&text=//%20work%20in%20progress...&fontSize=23&fontColor=FFFFFF&fontAlignY=75&animation=fadeIn" width="100%" alt="Work in progress..." />
+  <img src="./late-night-code.svg" width="100%" alt="Pixel art of a coder working late beside a sleeping cat" />
+  <br /><br />
+  <img src="./tagline.svg" width="420" alt="// still building, one commit at a time" />
 </p>
-
 
 
 

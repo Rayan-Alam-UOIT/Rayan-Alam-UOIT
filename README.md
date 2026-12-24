@@ -2,7 +2,7 @@
 
 > <img src="./bravella-transparent.svg" width="20" height="20" align="absmiddle" alt="Bravella Health" />  **Data Science & AI Developer @ Bravella Health** &nbsp;|&nbsp; <img src="./ontario-tech-transparent.svg" width="25" height="25" align="absmiddle" alt="Ontario Tech University" /> **CS & Math Student @ Ontario Tech University**
 
-I build **full-stack applications**, from responsive web platforms to an award-winning Android app, with a growing focus on **LLMs, AI agents, and intelligent systems**. My **co-op experience** has shown me how technology can make a real-world impact, motivating me to develop solutions that solve meaningful problems. Check out the pinned repositories below for some of the **projects** I've worked on.
+I build **full-stack applications**, from responsive web platforms to an award-winning Android app, with a growing focus on **LLMs, AI agents, and intelligent systems**. My **co-op experience** has shown me how technology can make a real-world impact, motivating me to develop solutions that solve meaningful problems. Check out the <kbd>↓ pinned repositories</kbd> below for some of the **projects** I've worked on.
 
 Currently sharpening my problem-solving skills through **daily LeetCode practice**, expanding my technical skill set and professional capabilities, and pursuing new challenges through **internships**, **certifications**, and involvement in **tech communities** across the GTA.
 
@@ -10,9 +10,9 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
 **Feel free to reach out or connect!**
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rayan-alam/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rayan-alam" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>
   <a href="mailto:alamrayan103@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a>
-  <a href="https://rayan-alam-uoit.github.io/" target="_blank"><img src="https://skillicons.dev/icons?i=htmx" width="40" height="40" alt="Portfolio" /></a>
+  <a href="https://rayanalam.dev" target="_blank"><img src="https://skillicons.dev/icons?i=htmx" width="40" height="40" alt="Portfolio" /></a>
 </p>
 
 

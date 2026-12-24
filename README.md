@@ -16,7 +16,7 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
 </p>
 
 
-<br />
+---
 
 
 <p align="center">

@@ -11,7 +11,7 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rayan-alam" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" title="LinkedIn" /></a>
-  <a href="mailto:alamrayan103@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" title="Gmail"/></a>
+  <a href="mailto:alamrayan103@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" title="Email Me"/></a>
   <a href="https://rayanalam.dev" target="_blank"><img src="https://skillicons.dev/icons?i=htmx" width="40" height="40" alt="Portfolio" title="Portfolio" /></a>
 </p>
 

@@ -19,19 +19,12 @@ Currently sharpening my problem-solving skills through **daily LeetCode practice
 
 ## Tech Stack
 
-### Languages
-[![Languages](https://skillicons.dev/icons?i=python,js,ts,cpp,java,dart)](https://skillicons.dev)
-
-### Frameworks & Runtime
-[![Frameworks](https://skillicons.dev/icons?i=angular,react,nodejs,flutter,django,flask)](https://skillicons.dev)
-
-### Cloud & DevOps
-[![Tools](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,nginx,git)](https://skillicons.dev)
-
-### AI/ML & Databases
-[![Libraries](https://skillicons.dev/icons?i=pytorch,sklearn,mysql,sqlite)](https://skillicons.dev)
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/10836697721d3f73b21c910861d4d6e2ed71d0d2/assets/pandas-auto.svg" width="48" height="48" />
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/10836697721d3f73b21c910861d4d6e2ed71d0d2/assets/numpy-auto.svg" width="48" height="48" />
+<p align="center">
+  <img src="./stack-languages.svg" width="49%" alt="Languages: Python, TypeScript, JavaScript, C++, Java, Dart" />
+  <img src="./stack-frameworks.svg" width="49%" alt="Frameworks: Angular, React, Node.js, Flutter, Django, Flask" />
+  <img src="./stack-cloud.svg" width="49%" alt="Cloud & DevOps: AWS, Docker, Kubernetes, Linux, Nginx, Git" />
+  <img src="./stack-data.svg" width="49%" alt="AI/ML & Databases: PyTorch, scikit-learn, MySQL, SQLite, pandas, NumPy" />
+</p>
 
 
 
